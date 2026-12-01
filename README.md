@@ -1,4 +1,4 @@
-# Diff Checker, build 08
+# Diff Checker, build 09
 
 Unzip, then open index.html in a browser.
 
@@ -12,3 +12,4 @@ Unzip, then open index.html in a browser.
 - Build 06: Ignore whitespace. Option to treat spacing differences as equal.
 - Build 07: Ignore case. Option to treat upper and lower case as equal.
 - Build 08: Copy result. Copies the diff as plain text.
+- Build 09: Dark mode. Button to switch between light and dark colours.

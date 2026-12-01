@@ -108,3 +108,8 @@ $("copy").addEventListener("click", async () => {
   $("copy").textContent = ok ? "Copied" : "Copy failed";
   setTimeout(() => ($("copy").textContent = "Copy result"), 1500);
 });
+// Toggle a class that swaps the colour variables.
+$("theme").addEventListener("click", () => {
+  const dark = document.body.classList.toggle("dark");
+  $("theme").textContent = dark ? "Light mode" : "Dark mode";
+});

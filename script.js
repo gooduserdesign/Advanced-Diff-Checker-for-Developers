@@ -15,6 +15,10 @@ function normalize(line) {
   if ($("ignore-space").checked) {
     line = line.replace(/\s+/g, " ").trim();
   }
+  // Compare everything in lower case.
+  if ($("ignore-case").checked) {
+    line = line.toLowerCase();
+  }
   return line;
 }
 
@@ -94,3 +98,4 @@ function swapSides() {
 }
 $("swap").addEventListener("click", swapSides);
 $("ignore-space").addEventListener("change", compare);
+$("ignore-case").addEventListener("change", compare);

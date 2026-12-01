@@ -40,3 +40,4 @@ body.dark {
   --bg: #12151c; --panel: #1b202a; --text: #e6e9ef;
   --border: #353d4d; --added: #173d27; --removed: #4a1f24;
 }
+.pane small { opacity: 0.65; }

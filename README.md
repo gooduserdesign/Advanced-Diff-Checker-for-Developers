@@ -1,4 +1,4 @@
-# Diff Checker, build 10
+# Diff Checker, build 11
 
 Unzip, then open index.html in a browser.
 
@@ -14,3 +14,4 @@ Unzip, then open index.html in a browser.
 - Build 08: Copy result. Copies the diff as plain text.
 - Build 09: Dark mode. Button to switch between light and dark colours.
 - Build 10: Live compare. Option to update the result while you type.
+- Build 11: Input counters. Shows line and character counts under each box.

@@ -119,3 +119,10 @@ function liveCompare() {
 }
 ["original", "changed"].forEach((id) => $(id).addEventListener("input", liveCompare));
 $("live").addEventListener("change", liveCompare);
+// Show the size of each input.
+["original", "changed"].forEach((id) => {
+  $(id).addEventListener("input", () => {
+    const value = $(id).value;
+    $(id + "-count").textContent = `${splitLines(value).length} lines, ${value.length} characters`;
+  });
+});

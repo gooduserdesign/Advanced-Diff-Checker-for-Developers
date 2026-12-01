@@ -1,4 +1,4 @@
-# Diff Checker, build 09
+# Diff Checker, build 10
 
 Unzip, then open index.html in a browser.
 
@@ -13,3 +13,4 @@ Unzip, then open index.html in a browser.
 - Build 07: Ignore case. Option to treat upper and lower case as equal.
 - Build 08: Copy result. Copies the diff as plain text.
 - Build 09: Dark mode. Button to switch between light and dark colours.
+- Build 10: Live compare. Option to update the result while you type.

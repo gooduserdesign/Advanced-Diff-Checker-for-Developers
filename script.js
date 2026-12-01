@@ -113,3 +113,9 @@ $("theme").addEventListener("click", () => {
   const dark = document.body.classList.toggle("dark");
   $("theme").textContent = dark ? "Light mode" : "Dark mode";
 });
+// Re-run the comparison on every edit when enabled.
+function liveCompare() {
+  if ($("live").checked) compare();
+}
+["original", "changed"].forEach((id) => $(id).addEventListener("input", liveCompare));
+$("live").addEventListener("change", liveCompare);

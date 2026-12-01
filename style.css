@@ -36,3 +36,7 @@ button { padding: 8px 14px; cursor: pointer; }
 .num { user-select: none; }
 label { cursor: pointer; }
 input[type="checkbox"] { vertical-align: middle; }
+body.dark {
+  --bg: #12151c; --panel: #1b202a; --text: #e6e9ef;
+  --border: #353d4d; --added: #173d27; --removed: #4a1f24;
+}

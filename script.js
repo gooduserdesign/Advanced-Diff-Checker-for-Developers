@@ -80,3 +80,12 @@ function clearAll() {
   $("original").focus();
 }
 $("clear").addEventListener("click", clearAll);
+// Trade the contents of the two boxes.
+function swapSides() {
+  const left = $("original").value;
+  const right = $("changed").value;
+  setText("original", right);
+  setText("changed", left);
+  compare();
+}
+$("swap").addEventListener("click", swapSides);

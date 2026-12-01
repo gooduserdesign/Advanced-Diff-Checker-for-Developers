@@ -34,3 +34,4 @@ button { padding: 8px 14px; cursor: pointer; }
 #summary { font-weight: 600; }
 .num { min-width: 3ch; text-align: right; opacity: 0.55; }
 .num { user-select: none; }
+label { cursor: pointer; }

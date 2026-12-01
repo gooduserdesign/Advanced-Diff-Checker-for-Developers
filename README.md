@@ -1,4 +1,4 @@
-# Diff Checker, build 05
+# Diff Checker, build 06
 
 Unzip, then open index.html in a browser.
 
@@ -9,3 +9,4 @@ Unzip, then open index.html in a browser.
 - Build 03: Line numbers. Each result row shows its line number in both versions.
 - Build 04: Clear button. Empties both boxes and the result.
 - Build 05: Swap sides. Switches the original and changed text.
+- Build 06: Ignore whitespace. Option to treat spacing differences as equal.

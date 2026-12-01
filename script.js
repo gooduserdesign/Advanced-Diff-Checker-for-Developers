@@ -11,6 +11,10 @@ function setText(id, value) {
 }
 
 function normalize(line) {
+  // Collapse runs of spaces and trim the ends.
+  if ($("ignore-space").checked) {
+    line = line.replace(/\s+/g, " ").trim();
+  }
   return line;
 }
 
@@ -89,3 +93,4 @@ function swapSides() {
   compare();
 }
 $("swap").addEventListener("click", swapSides);
+$("ignore-space").addEventListener("change", compare);

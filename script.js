@@ -99,3 +99,12 @@ function swapSides() {
 $("swap").addEventListener("click", swapSides);
 $("ignore-space").addEventListener("change", compare);
 $("ignore-case").addEventListener("change", compare);
+function diffText() {
+  const rows = diffLines(splitLines($("original").value), splitLines($("changed").value));
+  return rows.map((row) => SIGNS[row.type] + " " + row.text).join("\n");
+}
+$("copy").addEventListener("click", async () => {
+  const ok = await navigator.clipboard.writeText(diffText()).then(() => true, () => false);
+  $("copy").textContent = ok ? "Copied" : "Copy failed";
+  setTimeout(() => ($("copy").textContent = "Copy result"), 1500);
+});
